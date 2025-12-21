@@ -9,7 +9,7 @@ a line 8
 a line 9
 a line 10 changed in H2
 a line 11
-a line 12 changed in H4
+a line 12 resolved in M3 from H4 and S3
 a line 13
 a line 14
 a line 15
