@@ -15,6 +15,6 @@ a line 14
 a line 15
 a line 16
 a line 17
-a line 18
+a line 18 changed in B1
 a line 19
 a line 20
