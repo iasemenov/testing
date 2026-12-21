@@ -2,17 +2,17 @@ c line 1
 c line 2
 c line 3
 c line 4
-c line 5
+c line 5 changed in S1
 c line 6
 c line 7
 c line 8
 c line 9
-c line 10
+c line 10 changed only in M3
 c line 11
 c line 12
 c line 13
 c line 14
-c line 15
+c line 15 changed in S2
 c line 16
 c line 17
 c line 18
